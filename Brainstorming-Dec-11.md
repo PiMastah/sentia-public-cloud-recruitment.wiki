@@ -9,7 +9,7 @@ customer facing NodeJS application
 * EC2, ECS on EC2, ECS on FARGATE
 * EKS / no EKS
 * capabilities other than HTTP/S?
-** e.g. sending emails?
+  * e.g. sending emails?
 * Front end delivery?
 
 Front end?
