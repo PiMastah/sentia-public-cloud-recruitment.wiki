@@ -42,3 +42,4 @@ This project uses
 * 20m setup AWS account, create git repo
 * 10m outline wiki structure
 * 30m wiki: Environments
+* 5m planning: Environments
