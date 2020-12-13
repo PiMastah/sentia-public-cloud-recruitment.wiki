@@ -4,5 +4,38 @@ This project uses terraform to provide AWS resources.
 
 ## Topics
 
-* [https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Root-account-&-environments](Account considerations)
-* 
+* [https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Root-account-&-environments](Environments and general structure)
+* Modules
+** node webservice
+*** Load balancer & auto-scaling
+*** Front end ?
+*** User management ?
+** MongoDB cluster
+** FTP
+*** AWS transfer
+*** user migration
+** CRON server
+*** CloudWatch Events
+** Logging
+*** ElasticSearch
+*** CloudWatch integration
+** Security
+*** Networking / VPC
+*** IAM users
+** CI/CD
+** Alerting/Monitoring
+** Disaster Recovery / Business Continuity
+
+
+## Activities
+
+### Dec 11
+
+* 30min [Brainstorming ](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Brainstorming-Dec-11)
+* 30min refinement of the above
+
+### Dec 13
+
+* 20m setup AWS account, create git repo
+* 10m outline wioki structure
+* 30m wiki: Environments
