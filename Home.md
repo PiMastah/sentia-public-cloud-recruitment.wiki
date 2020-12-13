@@ -4,7 +4,7 @@ This project uses terraform to provide AWS resources.
 
 ## Topics
 
-* [https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Root-account-&-environments](Environments and general structure)
+* [Environments and general structure](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Root-account-&-environments)
 * Modules
   * node webservice
     * Load balancer & auto-scaling
