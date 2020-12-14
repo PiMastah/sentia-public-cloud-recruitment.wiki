@@ -9,9 +9,6 @@ This project uses
 * [Environments and general structure](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Root-account-&-environments)
 * Modules
   * [node web service](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Node-web-service-module)
-    * Load balancer & auto-scaling
-    * Front end ?
-    * User management ?
   * MongoDB cluster
   * FTP
     * AWS transfer
