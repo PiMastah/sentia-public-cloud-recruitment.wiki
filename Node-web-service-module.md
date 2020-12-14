@@ -47,13 +47,17 @@ If the on-prem servers are still available for workload execution, Outposts offe
 
 Best practice includes terminating SSL at the load balancer and using HTTP only in internal VPCs (e.g. from LB to service instance in ECS) and redirecting incoming requests to the LB from HTTP to HTTPS. This can be achieved using an [application load balancer](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/load-balancer-types.html#alb). The ALB is also capable of distributing requests to instances (also across availability zones) based on health and utilization of the instances. Furthermore, ALBs support HTTP/2 and WebSockets (which may or may not be already a part of the NodeJS app).
 
+### auto-scaling
+
+For automatic scaling of the amount of running service instances, the load balancer needs to be [attached to an auto-scaling group](https://docs.aws.amazon.com/autoscaling/ec2/userguide/attach-load-balancer-asg.html). The [ASG](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/autoscaling_group) itself will then determine minimum and maximum amount of instances among other things.
+
 ## static files (assets & front end)
 
 Since the reverse proxy is listed as a front for the NodeJS app only and the inner working s of the NodeJS app are not elaborated upon, the need for static file serving is not known. However, most web apps have some form of static files which need to be made available. In general, serving static files via any of the options above is possible. In practice, other options might be better suited and hence more cost-efficient depending on functional and non-functional requirements. Static file serving will not be addressed separately in the MVP, but it is strongly recommended to address this topic with the client to evaluate the actual needs in order to provide the most adequate approach (e.g. CloudFront + S3 for CDN).
 
 # Design decision
 
-In order to keep it simple, for the MVP milestone the NodeJS service workload should be configured to run on ECS via FARGATE. This simplifies the setup and maintenance quite dramatically as it does not require EC2 instances. ECS also integrates with an ALB for load balancing purposes. The load balancer should also be part of the Node app module.
+In order to keep it simple, for the MVP milestone the NodeJS service workload should be configured to run on ECS via FARGATE. This simplifies the setup and maintenance quite dramatically as it does not require EC2 instances. ECS also integrates with an ALB for load balancing purposes. The load balancer as well as an auto-sclaing group should also be part of the Node app module.
 
 If on-prem capacity is still available, it seems worthwhile to investigate Outposts.
 
