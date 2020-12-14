@@ -57,7 +57,7 @@ Since the reverse proxy is listed as a front for the NodeJS app only and the inn
 
 # Design decision
 
-In order to keep it simple, for the MVP milestone the NodeJS service workload should be configured to run on ECS via FARGATE. This simplifies the setup and maintenance quite dramatically as it does not require EC2 instances. ECS also integrates with an ALB for load balancing purposes. The load balancer as well as an auto-sclaing group should also be part of the Node app module.
+In order to keep it simple, for the MVP milestone the NodeJS service workload should be configured to run on ECS via FARGATE. This simplifies the setup and maintenance quite dramatically as it does not require EC2 instances. ECS also integrates with an ALB for load balancing purposes. The load balancer as well as an auto-scaling group should also be part of the Node app module.
 
 If on-prem capacity is still available, it seems worthwhile to investigate Outposts.
 
