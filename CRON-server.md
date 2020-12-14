@@ -22,5 +22,7 @@ As a best-practice and general goal, it should be desired to restrict each task 
 ## Design decision
 
 Run CRONs as ECS tasks triggered by CLoudWatch Events.
+
 Provide a CRON terraform module which contains all relevant CRONS (instances of the module below).
+
 Provide a terraform module which executes an ECS task based on at least a provided container image & version, command, role/policy and CRON expression.
