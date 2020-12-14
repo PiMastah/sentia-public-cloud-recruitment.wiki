@@ -13,8 +13,7 @@ This project uses
   * FTP
     * AWS transfer
     * user migration
-  * CRON server
-    * CloudWatch Events
+  * [CRON server](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/CRON-server)
   * Logging
     * ElasticSearch
     * CloudWatch integration
@@ -45,4 +44,6 @@ This project uses
 ### Dec 14
 
 * 45m wiki: Node web service
-* 5m planning; Node web service
+* 5m planning: Node web service
+* 15m wiki: CRON server
+* 5m planning: CRON server
