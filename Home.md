@@ -47,3 +47,4 @@ This project uses
 * 5m planning: Node web service
 * 15m wiki: CRON server
 * 5m planning: CRON server
+* 45m implementation: account setup
