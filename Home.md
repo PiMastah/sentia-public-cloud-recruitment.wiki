@@ -10,9 +10,7 @@ This project uses
 * Modules
   * [node web service](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Node-web-service-module)
   * MongoDB cluster
-  * FTP
-    * AWS transfer
-    * user migration
+  * [FTP](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/FTP)
   * [CRON server](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/CRON-server)
   * Logging
     * ElasticSearch
