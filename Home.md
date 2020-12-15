@@ -47,3 +47,8 @@ This project uses
 * 5m planning: CRON server
 * 45m implementation: account setup
 * 120m implementation: web service
+
+### Dec 15
+
+* 30m wiki: FTP
+* 5m planning: FTP
