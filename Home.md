@@ -9,7 +9,7 @@ This project uses
 * [Environments and general structure](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Root-account-&-environments)
 * Modules
   * [node web service](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Node-web-service-module)
-  * MongoDB cluster
+  * [MongoDB cluster](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/MongoDB-Cluster)
   * [FTP](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/FTP)
   * [CRON server](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/CRON-server)
   * Logging
