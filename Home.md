@@ -15,6 +15,7 @@ This project uses
     * central AWS account for log aggregation
     * ElasticSearch cluster
     * CloudWatch integration
+    * Kibana service & access
   * Security
     * Networking / VPC
     * IAM users
