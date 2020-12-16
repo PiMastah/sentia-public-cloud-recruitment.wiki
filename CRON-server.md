@@ -21,8 +21,12 @@ As a best-practice and general goal, it should be desired to restrict each task 
 
 ## Design decision
 
-Run CRONs as ECS tasks triggered by CLoudWatch Events.
+Run CRONs as ECS tasks triggered by CloudWatch Events.
 
 Provide a CRON terraform module which contains all relevant CRONS (instances of the module below).
 
 Provide a terraform module which creates a CloudWatch Event Rule to schedule an ECS task based on at least a provided container image & version, command, role/policy and CRON expression.
+
+CRON tasks can then be executed similarly to the web service approach (s. below) and will be started via CloudWatch Event trigger.
+
+![](https://raw.githubusercontent.com/PiMastah/sentia-public-cloud-recruitment/master/diagrams/ENV%20network.svg)
