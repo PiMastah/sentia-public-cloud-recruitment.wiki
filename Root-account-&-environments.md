@@ -22,3 +22,5 @@ Approach
 * one account per environment (assumption: only one team working on project) - https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/organizations_account
 * one terraform workspace per environment
 * components as configurable modules, re-used across workspaces
+
+![](https://raw.githubusercontent.com/PiMastah/sentia-public-cloud-recruitment/master/diagrams/Org%20structure.svg)
