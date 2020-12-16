@@ -62,3 +62,5 @@ In order to keep it simple, for the MVP milestone the NodeJS service workload sh
 If on-prem capacity is still available, it seems worthwhile to investigate Outposts.
 
 Further clarification regarding static file hosting is advised.
+
+![](https://raw.githubusercontent.com/PiMastah/sentia-public-cloud-recruitment/master/diagrams/ENV%20network.svg)
