@@ -31,3 +31,5 @@ For the MVP, users will be created using a list of user names and SSH keys for S
 ## Design Decision
 
 For the MVP, a single S3 bucket will contain the files for the FTP server. Only SFTP as described above will be supported. AWS Transfer will be used to provide the SFTP functionality.
+
+![](https://raw.githubusercontent.com/PiMastah/sentia-public-cloud-recruitment/master/diagrams/FTP.svg)
