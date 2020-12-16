@@ -12,7 +12,8 @@ This project uses
   * [FTP](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/FTP)
   * [CRON server](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/CRON-server)
   * Logging
-    * ElasticSearch
+    * central AWS account for log aggregation
+    * ElasticSearch cluster
     * CloudWatch integration
   * Security
     * Networking / VPC
@@ -53,3 +54,7 @@ This project uses
 * 5m planning: FTP
 * 30m implementation: FTP
 * 1h wiki: MongoDB
+
+### Dec 15
+
+* 1h wiki: add diagrams to showcase select concepts
