@@ -3,6 +3,10 @@ Welcome to the sentia-public-cloud-recruitment wiki!
 This project uses
 * terraform to provide AWS resources
 
+## Architecture Overview
+
+![](https://github.com/PiMastah/sentia-public-cloud-recruitment/blob/master/diagrams/ENV%20network.svg)
+
 ## Topics
 
 * [Environments and general structure](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Root-account-&-environments)
