@@ -65,3 +65,7 @@ This project uses
 ### Dec 15
 
 * 1h wiki: add diagrams to showcase select concepts
+
+### Dec 17
+
+* 30m wiki: update diagrams
