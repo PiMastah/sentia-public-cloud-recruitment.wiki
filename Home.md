@@ -5,6 +5,8 @@ This project uses
 
 ## Architecture Overview
 
+![](https://raw.githubusercontent.com/PiMastah/sentia-public-cloud-recruitment/master/diagrams/Org%20structure.svg)
+
 ![](https://github.com/PiMastah/sentia-public-cloud-recruitment/blob/master/diagrams/ENV%20network.svg)
 
 ## Topics
