@@ -63,4 +63,4 @@ If on-prem capacity is still available, it seems worthwhile to investigate Outpo
 
 Further clarification regarding static file hosting is advised.
 
-![](https://raw.githubusercontent.com/PiMastah/sentia-public-cloud-recruitment/master/diagrams/ENV%20network.svg)
+![](https://github.com/PiMastah/sentia-public-cloud-recruitment/blob/master/diagrams/Web%20service%20network.svg)
