@@ -31,6 +31,6 @@ For the MVP, the assumption is that a managed solution is utilized. MongoDB Atla
 The connectivity between the web app security group and the MongoDB Cluster can be managed via [IP whitelisting](https://registry.terraform.io/providers/mongodb/mongodbatlas/latest/docs/resources/project_ip_whitelist), which supports AWS security groups.
 The web application should then be able to connect to MongoDB Atlas via a connection string which can be derived from a [database user](https://registry.terraform.io/providers/mongodb/mongodbatlas/latest/docs/resources/database_user) resource.
 
-In the picture below for the MVP architecture, internet connectivity for each service task instance can be provided through the NAT GW -> Internet GW route. Alternatively, as described above, for a more sophisticated solution, the service security group can be connected with the IP whitelisting resource mentioned.
+In the picture below for the MVP architecture, internet connectivity for each service task instance could be provided through the NAT GW -> Internet GW route. Alternatively, as described above, for a more sophisticated solution, the service security group can be connected with the IP whitelisting resource mentioned.
 
-![](https://raw.githubusercontent.com/PiMastah/sentia-public-cloud-recruitment/master/diagrams/ENV%20network.svg)
+![](https://github.com/PiMastah/sentia-public-cloud-recruitment/blob/master/diagrams/ENV%20network.svg)
