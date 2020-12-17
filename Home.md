@@ -32,4 +32,4 @@ This project uses
 
 ## Activity log
 
-Can be found (here)[https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Activity-Log]
+Can be found [here](https://github.com/PiMastah/sentia-public-cloud-recruitment/wiki/Activity-Log)
