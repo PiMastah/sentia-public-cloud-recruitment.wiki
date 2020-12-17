@@ -29,4 +29,4 @@ Provide a terraform module which creates a CloudWatch Event Rule to schedule an 
 
 CRON tasks can then be executed similarly to the web service approach (s. below) and will be started via CloudWatch Event trigger.
 
-![](https://raw.githubusercontent.com/PiMastah/sentia-public-cloud-recruitment/master/diagrams/ENV%20network.svg)
+![](https://github.com/PiMastah/sentia-public-cloud-recruitment/blob/master/diagrams/Web%20service%20network.svg)
