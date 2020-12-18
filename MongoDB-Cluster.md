@@ -33,4 +33,6 @@ The web application should then be able to connect to MongoDB Atlas via a connec
 
 In the picture below for the MVP architecture, internet connectivity for each service task instance could be provided through the NAT GW -> Internet GW route. Alternatively, as described above, for a more sophisticated solution, the service security group can be connected with the IP whitelisting resource mentioned.
 
+TBD: One cluster per env or one cluster for all envs?
+
 ![](https://github.com/PiMastah/sentia-public-cloud-recruitment/blob/master/diagrams/ENV%20network.svg)
